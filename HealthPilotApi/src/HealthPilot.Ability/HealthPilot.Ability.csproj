@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="AutoMapper" Version="14.0.0" />
+		<PackageReference Include="Youshow.Ace.Ability" Version="8.0.9" />
+		<!--<PackageReference Include="Youshow.Ace.AutoMapper" Version="8.0.9" />-->
+		<PackageReference Include="Youshow.Ace.Logger" Version="8.0.9" />
+		<PackageReference Include="Youshow.Ace.AspNetCore.Jwt" Version="8.0.9" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\HealthPilot.Domain\HealthPilot.Domain.csproj" />
+		<ProjectReference Include="..\HealthPilot.EntityFrameworkCore\HealthPilot.EntityFrameworkCore.csproj" />
+		<ProjectReference Include="..\HealthPilot.Ability.Docking\HealthPilot.Ability.Docking.csproj" />
+	</ItemGroup>
+
+</Project>
